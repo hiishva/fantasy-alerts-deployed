@@ -1,78 +1,78 @@
 {
-  "week": 12,
+  "week": 16,
   "teamsChecked": 4,
-  "totalAlerts": 0,
-  "injuryAlerts": 0,
+  "totalAlerts": 2,
+  "injuryAlerts": 2,
   "byeAlerts": 0,
   "standings": [
     {
       "rank": 1,
       "team": "Ishva's ER Waiting room",
-      "wins": 8,
+      "wins": 11,
       "losses": 3,
       "ties": 0,
-      "points": 1694.22
+      "points": 2242.08
     },
     {
       "rank": 2,
       "team": "Diya Knows Ball",
-      "wins": 7,
-      "losses": 4,
+      "wins": 9,
+      "losses": 5,
       "ties": 0,
-      "points": 1758.1600000000003
+      "points": 2226.7400000000002
     },
     {
       "rank": 3,
       "team": "Khushi's Scoregasms",
-      "wins": 4,
-      "losses": 7,
+      "wins": 5,
+      "losses": 9,
       "ties": 0,
-      "points": 1565.78
+      "points": 1953.84
     },
     {
       "rank": 4,
       "team": "ImmaWin",
       "wins": 3,
-      "losses": 8,
+      "losses": 11,
       "ties": 0,
-      "points": 1551.6200000000001
+      "points": 1898.88
     }
   ],
   "topScorers": [
     {
-      "player": "Dak Prescott",
+      "player": "Tetairoa McMillan",
       "team": "ImmaWin",
-      "position": 1,
-      "points": 35.9,
-      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/2577417.png"
-    },
-    {
-      "player": "Jonah Coleman",
-      "team": "Diya Knows Ball",
-      "position": 2,
-      "points": 34.900000000000006,
-      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4702555.png"
-    },
-    {
-      "player": "CeeDee Lamb",
-      "team": "Diya Knows Ball",
       "position": 3,
-      "points": 30.200000000000003,
-      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4241389.png"
+      "points": 34.1,
+      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4685472.png"
     },
     {
-      "player": "Ashton Jeanty",
+      "player": "Josh Allen",
       "team": "Khushi's Scoregasms",
-      "position": 2,
-      "points": 27.9,
-      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4890973.png"
+      "position": 1,
+      "points": 32.54,
+      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3918298.png"
     },
     {
       "player": "Jahmyr Gibbs",
       "team": "Diya Knows Ball",
       "position": 2,
-      "points": 27.8,
+      "points": 30.200000000000003,
       "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4429795.png"
+    },
+    {
+      "player": "Christian McCaffrey",
+      "team": "Ishva's ER Waiting room",
+      "position": 2,
+      "points": 28.200000000000003,
+      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3117251.png"
+    },
+    {
+      "player": "Dak Prescott",
+      "team": "ImmaWin",
+      "position": 1,
+      "points": 28.04,
+      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/2577417.png"
     }
   ],
   "teams": [
@@ -88,7 +88,22 @@
     },
     {
       "name": "Diya Knows Ball",
-      "alerts": [],
+      "alerts": [
+        {
+          "player": "Bijan Robinson",
+          "team": "ATL",
+          "position": 2,
+          "reason": "INJURY: QUESTIONABLE",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4430807.png"
+        },
+        {
+          "player": "Amon-Ra St. Brown",
+          "team": "DET",
+          "position": 3,
+          "reason": "INJURY: QUESTIONABLE",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4374302.png"
+        }
+      ],
       "byeCount": 0
     },
     {
